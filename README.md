@@ -4,7 +4,7 @@ This repository contains my research project submitted in the 4th EELISA Student
 
 ## Files and use 
 
-The "Analysis folder" contains the datasets and script for the final analysis of the project. 
+The "Analysis" folder contains the datasets and script for the final analysis of the project. 
 The "Correlation Claude", "Correlation Gemini" and "Correlation Phi4" folders contain the datasets and scripts used to create the datasets for the final analysis.
 To run the scripts, Python 3.12 is needed with the following librairies: Pandas, Seaborn, Matplotlib, Numpy, and SciPy.
 
