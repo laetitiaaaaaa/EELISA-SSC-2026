@@ -1,4 +1,4 @@
-# EELISA-SSC-2026-Laetitia-Carli
+# EELISA-SSC-2026
 
 This repository contains my research project submitted in the 4th EELISA Student Competition, which took place in Madrid in April 2026. 
 
